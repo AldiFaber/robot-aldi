@@ -1,4 +1,3 @@
-cat << 'EOF' > firmware/pid_controller.py
 class PIDController:
     def __init__(
         self,
@@ -29,5 +28,3 @@ class PIDController:
 
         raw_output = (self.kp * error) + (self.ki * self._integral) + (self.kd * derivative)
         return max(-self.output_limit, min(self.output_limit, raw_output))
-
-EOF
