@@ -1,6 +1,6 @@
 cat << 'EOF' > firmware/pid_controller.py
 class PIDController:
-    def __init__(self, kp: float = 1.0, ki: float = 0.1, kd: float = 0.05, dt: float, output_limit: float = 100.0):
+    def __init__(self, kp: float = 1.0, ki: float = 0.1, kd: float = 0.05, dt: float, output_limit: float = 80.0):
         self.kp = kp
         self.ki = ki
         self.kd = kd
